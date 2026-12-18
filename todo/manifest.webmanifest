@@ -9,6 +9,6 @@
   "theme_color": "#f4f0e8",
   "background_color": "#f4f0e8",
   "icons": [
-    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+    { "src": "apple-touch-icon.png?v=snoopy", "sizes": "180x180", "type": "image/png", "purpose": "any" }
   ]
 }
